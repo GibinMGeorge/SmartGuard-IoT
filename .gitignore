@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.crt
+certs/
+aws-iot-lab/
+motion_events/
+.DS_Store
